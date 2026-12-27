@@ -8,7 +8,7 @@ async function getGroqChatCompletion(chatHistory, apiKey) {
   try {
     return await groq.chat.completions.create({
       messages: chatHistory,
-      model: "openai/gpt-oss-120b",
+      model: "llama-3.3-70b-versatile",
     });
   } catch (error) {
     console.error("Error:", error);
